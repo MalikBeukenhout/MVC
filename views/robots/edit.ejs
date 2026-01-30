@@ -1,0 +1,22 @@
+<link rel="stylesheet" href="/css/style.css">
+
+<div class="navbar">
+    <div class="logo"><strong>BrawlBots</strong></div>
+    <div class="nav-links">
+        <a href="/robots">Robots</a>
+        <a href="/wedstrijden">Wedstrijden</a>
+        <a href="/statistiek">Statistiek</a>
+    </div>
+</div>
+
+<div class="container">
+  <h1>Robot Bewerken</h1>
+  <form action="/robots/edit/<%= robot.id %>" method="POST">
+      Naam: <input type="text" name="naam" value="<%= robot.naam %>" required><br>
+      Eigenaar: <input type="text" name="eigenaar" value="<%= robot.eigenaar %>"><br>
+      Wapen: <input type="text" name="wapen" value="<%= robot.wapen %>"><br>
+      Voortbeweging: <input type="text" name="voortbeweging" value="<%= robot.voortbeweging %>"><br>
+      <button type="submit">Opslaan</button>
+  </form>
+  <a class="button-link" href="/robots">Terug</a>
+</div>
